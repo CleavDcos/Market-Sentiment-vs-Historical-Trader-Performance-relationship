@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Runtime Files
+.jupyter/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# PDF Reports (optional)
+report.pdf
+
+# Large Data Files (optional)
+# Uncomment if datasets are very large
+# data/*.csv
+
+# UV
+.uv/
